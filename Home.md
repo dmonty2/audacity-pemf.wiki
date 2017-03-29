@@ -9,5 +9,5 @@ Welcome to the audacity-pemf wiki!  Info on frequencies and pulse forms.
 2. [Bemer](https://www.google.com/patents/EP0995463A1?cl=en)
 3. Square.
 4. General Observances:
-a. DC pulse is preferred over AC
-b. Sinusoidal in very short bursts.  Less than 1ms.
+* DC pulse is preferred over AC
+* Sinusoidal in very short bursts.  Less than 1ms.
