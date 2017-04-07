@@ -1,4 +1,4 @@
-All of the following pulses are at 120Hz.  A 1ms section is highlighted to give time perspective.  I do not own a magnetometer, all I had to work with is a microphone which seems to record Faraday’s Law of Electromagnetic Induction.  The microphone only picks up immediate 1ms pulse and can not detect when the coil is engaged for longer periods.  I've been trying to ascertain if this faster frequency with high induction accompanied with the slow pulse is the formula for a good PEMF pulse.  I've also been looking at boosting induction with DC offset.
+I wanted to experiment with Audacity and Nyquist Plugins to discover how various wave forms interact with the coil.  All of the following pulses are at 120Hz.  A 1ms section is highlighted to give time perspective.  I do not own a magnetometer, all I had to work with is a microphone which seems to record Faraday’s Law of Electromagnetic Induction.  The microphone only picks up immediate 1ms pulse and can not detect when the coil is engaged for longer periods.  I've been trying to ascertain if this faster frequency with high induction accompanied with the slow pulse is the formula for a good PEMF pulse.  I've also been looking at boosting induction with DC offset.
 
 Audacity was used to create the wave form, which is played through an amplifier to a coil and recorded back into audacity using a microphone.  I do wish I had some sort of proper magnetometer... Just have to make due.
 ![Mic and coil](https://dmonty2.github.io/Microphone-and-coil.png)
@@ -25,7 +25,13 @@ I found that if I repeat(stretch) the Bemer wave form to 6+ "humps" on the X axi
 
 Because the following two pulses are overall shorter that Bassett and Bemer they can be used to drive the magnet at higher frequencies.
 Sine wave with short ~1ms pulse. (below)
-![Alttxt](https://dmonty2.github.io/Sine.png)
+![Sine](https://dmonty2.github.io/Sine.png)
 
 Square wave with short ~1ms pulse. (below)
-![Alttxt](https://dmonty2.github.io/Square.png)
+![Square](https://dmonty2.github.io/Square.png)
+
+
+
+***
+Now louder is NOT better.  This ruins the DC pulse form.
+![Too Loud](https://dmonty2.github.io/Too-loud.png)
