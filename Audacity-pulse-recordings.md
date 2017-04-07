@@ -13,7 +13,7 @@ Notice on the square pulse, that the microphone can only pick up the -1 to +1 sw
 
 Bassett style pulse. (below)
 ![Bassett](https://dmonty2.github.io/Bassett.png)
-Bassett style pulse with DC offset.  Notice the microphone picked this one up as having the strongest inversion relative to all of the other recordings. (below)
+Bassett style pulse with DC offset.  Notice the microphone picked this one up as having the strongest magnetic induction relative to all of the other recordings. (below)
 ![Bassett DC offset](https://dmonty2.github.io/Bassett-with-dc-offset.png)
 
 Bemer style pulse. (below)
