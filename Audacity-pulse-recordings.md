@@ -35,3 +35,4 @@ Square wave with short ~1ms pulse. (below)
 ***
 Now louder is NOT better.  This ruins the DC pulse form.
 ![Too Loud](https://dmonty2.github.io/Too-loud.png)
+Audacity and xoscope were used to find optimal volume settings for the audio player and amplifier so as to stop this type of distortion.
