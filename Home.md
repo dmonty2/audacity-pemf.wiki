@@ -11,3 +11,4 @@ Welcome to the audacity-pemf wiki!  Info on frequencies and pulse forms.
 4. General Observances:
 * DC pulse is preferred over AC
 * Sinusoidal in very short bursts.  Less than 1ms.
+SEE [Audacity Pulse Recordings](https://github.com/dmonty2/audacity-pemf/wiki/Audacity-pulse-recordings)
