@@ -11,21 +11,21 @@ Audacity has a built in Tone Generator that can create Sine and Square waves.  T
 Notice on the square pulse, that the microphone can only pick up the -1 to +1 swing for ~1ms then the wave form tapers off.
 
 
-Bassett style pulse.
+Bassett style pulse. (below)
 ![Bassett](https://dmonty2.github.io/Bassett.png)
-Bassett style pulse with DC offset.  Notice the microphone picked this one up as having the strongest inversion relative to all of the other recordings.
+Bassett style pulse with DC offset.  Notice the microphone picked this one up as having the strongest inversion relative to all of the other recordings. (below)
 ![Bassett DC offset](https://dmonty2.github.io/Bassett-with-dc-offset.png)
 
-Bemer style pulse.
+Bemer style pulse. (below)
 ![Bemer](https://dmonty2.github.io/Bemer.png)
-Bemer style pulse with DC offset.  Note how DC offset increases the strength.
+Bemer style pulse with DC offset.  Note how DC offset increases the strength. (below)
 ![Bemer DC offset](https://dmonty2.github.io/Bemer-with-dc-offset.png)
 I found that if I repeat(stretch) the Bemer wave form to 6+ "humps" on the X axis, then the y access morphs from a DC induction into an unwanted AC induction.
 
 
 Because the following two pulses are overall shorter that Bassett and Bemer they can be used to drive the magnet at higher frequencies.
-Sine wave with short ~1ms pulse.
+Sine wave with short ~1ms pulse. (below)
 ![Alttxt](https://dmonty2.github.io/Sine.png)
 
-Square wave with short ~1ms pulse.
+Square wave with short ~1ms pulse. (below)
 ![Alttxt](https://dmonty2.github.io/Square.png)
