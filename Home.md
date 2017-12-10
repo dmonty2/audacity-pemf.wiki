@@ -1,7 +1,7 @@
 Welcome to the audacity-pemf wiki!  Info on frequencies and wave forms.
 
 # Frequencies
-* List google scholar articles summarize frequencies.  Research papers usually have frequencies. e.g. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4834823/
+* Google scholar has many articles that contain details on PEMF frequencies.  Research papers contain detail on frequencies in order for other other scientists to replicate the results. e.g. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4834823/
 * I've been working with two frequencies. One to drive the magnet and Two for pulsing on/off.  Below is an example of 120Hz magnet being pulsed at 4Hz.  The low pulse frequency seems to be the most helpful.
 ![Alttxt](https://dmonty2.github.io/120Hz-at-4Hz-pulse.png)
 * When creating magnet-frequency@pulse-rate numbers they should be roughly divisible into each other or else the pulse will crop the magnetic wave in mid cycle.  Zoom in (ctrl+mouse-wheel) to see the resulting pulse wave.  
